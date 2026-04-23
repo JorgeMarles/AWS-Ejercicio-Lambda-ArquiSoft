@@ -1,0 +1,16 @@
+# Build artifacts de AWS SAM
+.aws-sam/
+packaged.yaml
+
+# Compilados de Go
+bootstrap
+mylambda-go/bootstrap
+
+# Entornos y dependencias
+vendor/
+.env
+
+# Archivos de IDE y OS
+.vscode/
+.idea/
+.DS_Store
